@@ -1,0 +1,43 @@
+[project]
+name = "fiap-postech-fase05"
+version = "0.1.0"
+description = "Datathon Fase 5: Copilot de Suporte com RAG, guardrails e observabilidade"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+    "pydantic>=2.6",
+    "pandas>=2.2,<3",
+    "scikit-learn>=1.5",
+    "joblib>=1.4",
+    "mlflow>=3.1",
+    "evidently==0.7.23",
+    "pypdf>=4.0",
+    "langchain>=0.2",
+    "langchain-community>=0.3",
+    "langchain-openai>=0.2",
+    "faiss-cpu>=1.8",
+    "pydantic-settings>=2.2",
+    "langchain-core>=0.3",
+    "langchain-text-splitters>=0.3",
+    "fpdf2>=2.7",
+    "huggingface-hub>=0.24",
+    "python-dotenv>=1.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[tool.ruff]
+src = ["src", "tests", "scripts"]
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
