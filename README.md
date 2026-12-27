@@ -18,3 +18,7 @@ Treino no dataset público `Tobi-Bueck/customer-support-tickets`, revisão `ddf1
 | LogisticRegression | 0.762 | 0.737 |
 
 O modelo salvo é o LinearSVC. As duas runs ficam no experimento `triage` do MLflow local.
+
+## Drift
+
+Relatório de drift: `reports/drift_report.html`. O script degrada os textos de referência (gíria, erro de digitação e corte) e o Evidently compara `chars`, `words`, `oov_ratio` e `category`.
