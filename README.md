@@ -22,3 +22,13 @@ O modelo salvo é o LinearSVC. As duas runs ficam no experimento `triage` do MLf
 ## Drift
 
 Relatório de drift: `reports/drift_report.html`. O script degrada os textos de referência (gíria, erro de digitação e corte) e o Evidently compara `chars`, `words`, `oov_ratio` e `category`.
+
+## Nuvem
+
+Desenho de referência na Azure:
+
+- A API sobe em Azure Container Apps, com autoscale pela quantidade de requisições.
+- A chave do Azure OpenAI fica no Key Vault. O container recebe a identidade gerenciada, sem chave na imagem.
+- O índice do manual pode sair da memória e ir para o Azure AI Search quando houver mais de um manual.
+- Logs de categoria, latência e bloqueio de guardrail vão para o Azure Monitor. O texto do chamado fica de fora.
+- O recurso do Azure OpenAI fica numa região definida pela dupla, e o README da entrega registra essa região quando o deployment existir.
