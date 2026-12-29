@@ -81,7 +81,13 @@ Desenho de referência na Azure:
 - [x] Relatório Evidently em `reports/drift_report.html`
 - [x] `Dockerfile` e `requirements.txt`
 - [x] README com nuvem e LGPD
-- [ ] Vídeo de 5 minutos
+- [x] Vídeo de 5 minutos
+
+## Vídeo STAR
+
+O vídeo (até 5 minutos) mostra o Copilot de Suporte: Swagger com `/predict` e `/chat`, o bloqueio do guardrail, o painel do MLflow e o relatório de drift do Evidently.
+
+Link: https://youtu.be/644xqftOnwU
 
 ## Critérios
 
