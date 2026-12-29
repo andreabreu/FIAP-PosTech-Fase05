@@ -32,3 +32,13 @@ Desenho de referência na Azure:
 - O índice do manual pode sair da memória e ir para o Azure AI Search quando houver mais de um manual.
 - Logs de categoria, latência e bloqueio de guardrail vão para o Azure Monitor. O texto do chamado fica de fora.
 - O recurso do Azure OpenAI fica numa região definida pela dupla, e o README da entrega registra essa região quando o deployment existir.
+
+## LGPD
+
+- Finalidade: triagem do chamado e resposta técnica com base no manual.
+- Minimização: o classificador usa só o texto. Nome, documento e contato não são campos da API.
+- Mascaramento: e-mail, CPF, telefone, cartão e IP são trocados por marcadores antes do LLM.
+- Log: não grava o texto do chamado.
+- Retenção: o protótipo não persiste chamados. Em produção, a retenção seria o prazo do atendimento e depois o descarte.
+- Limite: o mascaramento é regex. Nome próprio e endereço sem padrão fixo podem passar.
+- Transferência: se o deployment do Azure OpenAI ficar fora do Brasil, o texto mascarado sai do país. A base legal e o aviso ao titular precisam cobrir essa transferência.
