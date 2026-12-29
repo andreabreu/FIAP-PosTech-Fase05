@@ -4,5 +4,11 @@ __pycache__/
 .env
 mlflow.db
 mlruns/
+.pytest_cache/
+.ruff_cache/
 data/*
 !data/README.md
+!data/manual/
+!data/manual/**
+*.faiss
+models/reference.csv
